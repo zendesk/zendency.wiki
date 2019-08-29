@@ -7,7 +7,12 @@ zendency development
 
 ---
 
-zafClient is included in the build and you can access it by doing
+You'll need to add the `ZAF_SDK` to your `index.html`
+```html
+<script type="text/javascript" src="https://static.zdassets.com/zendesk_app_framework_sdk/2.0/zaf_sdk.min.js"></script>
+```
+
+After that you can access it by importing the client as such:
 ```javascript
 import zafClient from 'zafClient'
 ```
