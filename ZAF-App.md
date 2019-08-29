@@ -7,6 +7,13 @@ zendency development
 
 ---
 
+zafClient is included in the build and you can access it by doing
+```javascript
+import zafClient from 'zafClient'
+```
+
+---
+
 ##### Bundle project for Zendesk Marketplace
 Bundles your project for being uploaded to Zendesk Marketplace or as private app
 
