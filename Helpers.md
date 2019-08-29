@@ -11,3 +11,11 @@ zendency version {filename.json}
 ```shell
 zendency changelog
 ```
+
+---
+
+##### Generate translated files from master file based on translation keys
+
+```shell
+zendency i18n {input} {output}
+```
