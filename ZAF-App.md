@@ -50,7 +50,8 @@ zendency bundle {optional filename}
   "./src/stylesheet/"
 ],
 
-// Parameters from manifest.json that we default to in development
+// Default parameter values to be used in manifest.json
+// Environment variables can be used by writing them as such $TOKEN
 "parameters": {
   "token": "..."
 }
