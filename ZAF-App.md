@@ -54,7 +54,7 @@ zendency bundle {optional filename}
 // Environment variables can be used by writing them as such $TOKEN
 "parameters": {
   "token": "$TOKEN",
-  "hasVoice": true
+  "hasFeature": true
 }
 
 // Path to translation file needed for Zendesk App
