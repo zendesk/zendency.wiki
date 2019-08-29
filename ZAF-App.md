@@ -53,7 +53,8 @@ zendency bundle {optional filename}
 // Default parameter values to be used in manifest.json
 // Environment variables can be used by writing them as such $TOKEN
 "parameters": {
-  "token": "..."
+  "token": "$TOKEN",
+  "hasVoice": true
 }
 
 // Path to translation file needed for Zendesk App
